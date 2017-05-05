@@ -22,6 +22,7 @@ Add path to the bin directory of ant (C:\path\to\ant\bin) to the PATH environmen
 In Eclipse errors appear, therefore modify Buildpath. Select "Add external JARs" to Buildpath:
 - sunjce_provider.jar (/path/to/java/jdk/lib/ext)
 - jce.ar (/path/to/java/jdk/lib)
+
 Now you can program CTP as you wish using Eclipse 👍 
 
 If you want to build an CTP installer:

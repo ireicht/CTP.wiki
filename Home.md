@@ -16,6 +16,7 @@ if manual install, make sure that uservariable (environment variables) ANT_HOME 
 Add path to the bin directory of ant (C:\path\to\ant\bin) to the PATH environment variable.
 
 - Checkout CTP source code from github https://github.com/johnperry/CTP
+- I would recommend extending your features based on the latest release (e.g. git checkout x67)
 - In Eclipse klick on File -> Import -> (to your previously checked out CTPsrc)
 - (be aware, error appear but can be fixed easily) When Eclipse asks, use Project-Wizzard -> Java (Create a Java Project from an Ant Buildfile)
 
